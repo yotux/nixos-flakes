@@ -2,7 +2,7 @@
 
 {
 
-  enviroment.systemPackages = with pkgs; [
+  environment.systemPackages = with pkgs; [
   # package name
   vorta
   vlc
