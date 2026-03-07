@@ -41,6 +41,7 @@
             ./modules/printer.nix
             ./modules/vpn.nix
 	    ./modules/software.nix
+	    ./modules/distrobox.nix
             # any other shared modules …
           ];
         };
