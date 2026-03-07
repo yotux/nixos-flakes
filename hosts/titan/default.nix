@@ -112,9 +112,9 @@
   environment.systemPackages = with pkgs; [
   #  vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
   #  wget
-  (pkgs.writeShellScriptBin "nix-clean" (builtins.readFile ./scripts/nix-clean.sh))
-  (pkgs.writeShellScriptBin "nix-usage" (builtins.readFile ./scripts/nix-usage.sh))
-  (pkgs.writeShellScriptBin "nix-nuclear" (builtins.readFile ./scripts/nix-nuclear.sh))
+#  (pkgs.writeShellScriptBin "nix-clean" (builtins.readFile .../scripts/nix-clean.sh))
+#  (pkgs.writeShellScriptBin "nix-usage" (builtins.readFile .../scripts/nix-usage.sh))
+#  (pkgs.writeShellScriptBin "nix-nuclear" (builtins.readFile .../scripts/nix-nuclear.sh))
   neovim
   ghostty
   git
