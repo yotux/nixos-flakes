@@ -8,7 +8,7 @@
   environment.systemPackages = with pkgs; [
     distrobox          # the DistroBox CLI
     podman             # OCI container runtime (root‑less, works great on NixOS)
-    xorg.xhost         # tiny utility to grant X‑access to containers
+    xhost         # tiny utility to grant X‑access to containers
     # optional: extra GUI utilities you might want inside the box
     # e.g., gnome3.gnome-terminal, firefox, gimp, libreoffice
   ];
