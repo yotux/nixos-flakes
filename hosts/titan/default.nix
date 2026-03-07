@@ -119,8 +119,6 @@
   gnupg
   pinentry-curses
   gparted
-  vlc
-  nmap
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

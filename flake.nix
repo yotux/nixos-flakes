@@ -40,6 +40,7 @@
             ./hosts/titan/default.nix               # host‑specific
             ./modules/printer.nix
             ./modules/vpn.nix
+	    ./modules/software.nix
             # any other shared modules …
           ];
         };
