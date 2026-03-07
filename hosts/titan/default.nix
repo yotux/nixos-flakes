@@ -87,7 +87,7 @@
   users.users.nmurray = {
     isNormalUser = true;
     description = "Nathan Murray";
-    extraGroups = [ "networkmanager" "wheel" "lp" ];
+    extraGroups = [ "networkmanager" "wheel" "lp" "podman" ];
     packages = with pkgs; [
       kdePackages.kate
       tree
